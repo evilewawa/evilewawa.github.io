@@ -1,195 +1,242 @@
 <!DOCTYPE html>
-<html >
-    <head>
-        <meta charset = "utf-8">
-        <title>Maaz Khan | Portfolio</title>
-        <link rel = "stylesheet" href = "index.css">
-    </head>
-    
-    <body id = "body" onload = "createAnimations()">
-        <header >
-            <div class = "header_container">
-            
-                <div class = "pfp_container">
-                    <img src = "maazpic small.jpg" class = "pfp"/>
-                </div>
-                <div class = "header_content">
-                    <ul class= "icon_container">
-                        
-                        <li class = "icon"><a href = 'https://www.linkedin.com/in/maaz-khan-699a7820a/' target = "_blank"><img src = "linkinicon.png"/></a></li>
-                        <li class = "icon"><a href = 'https://www.github.com/evilewawa' target = "_blank"><img src = "github icon.svg"/></a></li>
-                        <li class = "icon"><a href="Maaz_Khan_Resume_2023_2024.pdf" target="_blank"><img src = "resume icon.png"/></a></li>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maaz Khan | Portfolio</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body onload="createAnimations()">
+
+    <!-- ── Nav ──────────────────────────────────────────── -->
+    <nav>
+        <span class="nav-logo">maaz@portfolio:~$</span>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </nav>
+
+    <!-- ── Hero ─────────────────────────────────────────── -->
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="hero-avatar">
+                <img src="maazpic small.jpg" alt="Maaz Khan">
+            </div>
+            <div class="hero-text">
+                <p class="hero-greeting">// Hello, world!</p>
+                <h1 class="hero-name">Maaz <span>Khan</span></h1>
+                <p class="hero-subtitle">CS Student at University of British Columbia</p>
+                <ul class="hero-icons">
+                    <li>
+                        <a href="https://www.linkedin.com/in/maaz-khan-699a7820a/" target="_blank" aria-label="LinkedIn">
+                            <img src="linkinicon.png" alt="LinkedIn">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.github.com/evilewawa" target="_blank" aria-label="GitHub">
+                            <img src="github icon.svg" alt="GitHub">
+                        </a>
+                    </li>
+                </ul>
+                <a href="Maaz_Khan_Resume_2024_2025.pdf" target="_blank" class="hero-resume-btn">
+                    ↓ Resume
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ── About ────────────────────────────────────────── -->
+    <section class="section fade-in" id="about">
+        <p class="section-label">About</p>
+        <h2 class="section-title">Who I am</h2>
+        <div class="about-grid">
+            <div class="card">
+                <p class="card-title">Background</p>
+                <p class="about-text">
+                    I started programming as a hobby 3 years ago. Taking no official programming courses until my enrollment at the University of Toronto, most of my knowledge is self-taught and fueled purely by personal motivation. I have experience building applications with React Native and JavaScript, scraping the web using Selenium and Python, and have experimented with Unity in C# and Arduino in C++. I even taught as an instructor at My Code Club, teaching Python and Scratch to students.
+                </p>
+            </div>
+            <div class="card">
+                <p class="card-title">Contact</p>
+                <ul class="contact-list">
+                    <li>
+                        <span class="contact-icon">✉</span>
+                        khanmaaz@gmail.com
+                    </li>
+                    <li>
+                        <span class="contact-icon">📞</span>
+                        +1 (437) 922 7796
+                    </li>
+                    <li>
+                        <div class="contact-icon">
+                            <img src="linkinicon.png" alt="LinkedIn">
+                        </div>
+                        <a href="https://www.linkedin.com/in/maaz-khan-699a7820a/" target="_blank" style="color:#58a6ff">LinkedIn</a>
+                    </li>
+                    <li>
+                        <div class="contact-icon">
+                            <img src="github icon.svg" alt="GitHub">
+                        </div>
+                        <a href="https://www.github.com/evilewawa" target="_blank" style="color:#58a6ff">GitHub</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── Education ────────────────────────────────────── -->
+    <section class="section fade-in" id="education">
+        <p class="section-label">Education</p>
+        <h2 class="section-title">Academic Background</h2>
+        <div class="edu-grid">
+            <div class="edu-card">
+                <p class="edu-school">University of British Columbia</p>
+                <p class="edu-degree">Bachelor of Science — Computer Science</p>
+                <p class="edu-year">2023 – 2026</p>
+            </div>
+            <div class="edu-card">
+                <p class="edu-school">University of Toronto</p>
+                <p class="edu-degree">Bachelor of Science</p>
+                <p class="edu-year">2022 – 2023</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── Experience ───────────────────────────────────── -->
+    <section class="section fade-in" id="experience">
+        <p class="section-label">Experience</p>
+        <h2 class="section-title">Where I've Worked</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <p class="timeline-org">Johnson &amp; Johnson</p>
+                    <p class="timeline-role">Software Project Management Intern</p>
+                    <p class="timeline-date">2023</p>
+                    <ul>
+                        <li>Spearheaded development of a Tableau &amp; MySQL reporting system integrating SAP, CDL, and Denodo data — reduced manual data processing time by 30%.</li>
+                        <li>Built a Power Automate + Dataverse SDK automation script to consolidate contract expiry management, saving 20+ hours of manual work for 10 employees.</li>
+                        <li>Led initiative to consolidate Tableau dashboards, reducing infrastructure overhead by ~$10,000/year.</li>
                     </ul>
-                    <h1 id = "name">Maaz Khan</h1>
-                    <p style = "font-size: 25px; padding-left: 47px;">Student at University of British Columbia</p>
                 </div>
             </div>
-        </header>
-        <div class = "container">
-        
-        <div class = "content_container">
-            <!-- <div id = "navigation_container" class = "navigation_container"> a</div> -->
-            <div id = "main-container" class = "main_container" >
-                <section class = "backverylightblue" style = "display:inline-flex; position: relative; flex-direction: row;">
-                    <!-- about me section -->
-                    <div class = "about_me_container backwhite">
-                        <h1 style = "font-size: 50px; margin-bottom: 15px; padding-left: 10px;">About Me</h1>
-                        <p style = "font-size:20px; "> I started programming as hobby 3 years ago. Taking no official programming courses until my enrollment at the University of Toronto, most of my knowledge 
-                            is self taught and fueled purely by personal motivation. I have experience with creating applications using React Native and Javascript, scraping the web 
-                            using Selenium and Python and have experimented with Unity in C# and Arduino in C++. I even taught as an instructor at My Code Club teaching Python and 
-                            Scratch to students. I currently have no professional experience in an office workplace, however I am eager to learn and I strive to take initiative where I can.
-                        </p>
-                    </div>
-                    <div class = "contact_me backwhite">
-                        <h1 style = "font-size:40px;">Contact Me</h1>
-                        <ul class = "contact_me_info" style = "font-size: 20px;">
-                            <li>khanmaaz@gmail.com</li>
-                            <li>+1 (437) 922 7796</li>
-                            <li class = "icon"><a href = 'https://www.linkedin.com/in/maaz-khan-699a7820a/' target = "_blank"><img src = "linkinicon.png"/></a></li>
-                        <li class = "icon"><a href = 'https://www.github.com/evilewawa' target = "_blank"><img src = "github icon.svg"/></a></li>
-                        </ul>
-                    </div>
-                </section> 
-                <br/>
-                <h1 style = "font-size: 50px; margin-bottom:10px;padding-left:8vw; text-decoration: underline;">Education</h1>
-                <section class = "project_container backwhite" style = "flex-direction: row;" >
-                    <div class = "project">
-                        <h1 class = "project_title" >University of British Columbia<!--<a  href = 'https://github.com/evilewawa/workoutApp' target = "_blank" ><img class = 'project_icon' src = "github icon.svg" /></a>--></h1>
-                        <h1 class = "project_subtitle">Bachelor of Science, 2023 - 2026</h1>
-                        <h1 class = "project_title">University of Toronto</h1>
-                        <h1 class = "project_subtitle">Bachelor of Science, 2022-2023</h1>
 
-                    </div>
-                    <div class = "project_images"></div>
-             </section>
-             <br/>
-               <h1 style = "font-size: 50px; margin-bottom:10px;padding-left:8vw; text-decoration: underline;">Experience</h1>
-                <section class = "project_container backwhite" style = "flex-direction: row;" >
-                        <div class = "project">
-                            <h1 class = "project_title" > Software Project Management Intern </h1>
-                            <h4     class = "project_subtitle" >Johnson & Johnson <!--<a  href = 'https://github.com/evilewawa/workoutApp' target = "_blank" ><img class = 'project_icon' src = "github icon.svg" /></a>--></h4>
-                            <ul class = "project_description_list">
-                                <li>Spearheaded development of a robust Tableau and MySQL-based reporting system, integrating SAP, CDL database, and Denodo data, resulting in a 30% reduction in manual data processing time and empowering proactive decision-making.</li>
-                                <li>Created an automation script using integrations from Power Automate and Dataverse SDK in order to consolidate a contract expiry system in one place, saving 20+ hours in manual work and streamlining communication for 10 employees.</li>
-                                <li>Led initiative to consolidate information on Tableau to reduce space consumption and overhead by $10000 per year.</li>
-                            </ul>
-                        </div>
-                        <div class = "project_images"></div>
-                 </section>
-                <section class = "project_container backwhite" style = "flex-direction: row;" >
-                        <div class = "project">
-                            <h1 class = "project_title" > Information Technology Assistant </h1>
-                            <h4     class = "project_subtitle" >Canadian Mental Health Organization<!--<a  href = 'https://github.com/evilewawa/workoutApp' target = "_blank" ><img class = 'project_icon' src = "github icon.svg" /></a>--></h4>
-                            <ul class = "project_description_list">
-                                <li>Created and implemented a web scraping python script using Selenium and Pandas to gather and record data of over 500 users, helping save over $5000 per month for the department.</li>
-                                <li>Helped in creating an automation script on Azure Cloud for on-boarding processes to save 2+ hours in manual work for every new hire in the company.</li>
-                                <li>Used Azure active directory in helping maintain smooth flowing technical services for 300+ employees.</li>
-                            </ul>
-                        </div>
-                        <div class = "project_images"></div>
-                 </section>
-                <br/>                
-                <section class = "project_container backwhite" style = "flex-direction: row;" >
-                        <div class = "project">
-                            <h1 class = "project_title" >Instructor<!--<a  href = 'https://github.com/evilewawa/workoutApp' target = "_blank" ><img class = 'project_icon' src = "github icon.svg" /></a>--></h1>
-                            <h1 class="project_subtitle">My Code Club</h1>
-                            <ul class = "project_description_list">
-                                <li>Instructor of Python and Scratch</li>
-                                <li>I taught a class of students fundamentals of programming, creating a cirriculum and virtual classroom</li>
-                                <li>I was responsible for creating python tutorials that were distributed throughout the rest of the orginization</li>
-                            </ul>
-                        </div>
-                        <div class = "project_images"></div>
-                 </section>
-                <br/>
-                <h1 style = "font-size: 50px; margin-bottom:10px;padding-left:8vw; text-decoration: underline;">Projects </h1>
-                <section class = "project_container backwhite" style = "flex-direction: row;" >
-                        <div class = "project">
-                            <h1 class = "project_title" >Workout Logger<a  href = 'https://github.com/evilewawa/workout-app-frontend' target = "_blank" ><img class = 'project_icon' src = "github icon.svg" /></a><a  href = 'https://workout-tracker-ries.onrender.com/' target = "_blank" ><img class = 'project_icon' src = "link.webp" /></a></h1>
-                            <ul class = "project_description_list">
-                                <li>MongoDB, React, Node & Express, React Native</li>
-                                <li>My goal for this project was to create an application that could streamline all events in a workout, 
-                                    such that no manual effort would needed to be put in for logging or tracking time</li>
-                                <li>Currently I have implemented storage on MongoDB and basic functionalities of displaying logged workouts</li>
-                                <li>My next steps are to create an frontend on React Native, implement authorization,
-                                     and deploy the application to the public</li>
-                            </ul>
-                        </div>
-                        <div class = "project_images"></div>
-                        
-                 </section>
-                 <br/>
-                 <section class = "project_container backwhite" style = "flex-direction: column; " >
-                    <div class = "project">
-                        <h1 class = "project_title" >Visualizer Websites<!--<a  href = 'https://github.com/evilewawa/workoutApp' target = "_blank" ><img class = 'project_icon' src = "github icon.svg" /></a>--></h1>
-                        <ul class = "project_description_list">
-                            <li>HTML/CSS, Javascript</li>
-                            <li>These projects were a collection of visualizers that I used for demonstrating my understanding of basic computer science concepts</li>
-                            <li>I chose to create them specifically from scratch in order to gain a deeper understanding for the underlying algorithms</li>
-                            <li>These algorithms were useful in later projects such as my hexagon tessalation</li>
-                            <li>Feel free to click on the visuals below to explore the websites more!</li>
-                        </ul>
-                       <!-- Add animations of sorting algorithm, pathfinding algorithm and  hexagon tessalation pulse    <- can be done pure js w a setInterval or anime js                     -->
-                    </div>
-                    <div class = "website_demo_animations" >
-                        <a href = "https://evilewawa.github.io/sorting/" target = "_blank" ><div class = "website_anime sort_anime" id = "sorting_animation_div">
-                            
-                        </div></a>
-                        <a href = "https://evilewawa.github.io/pathfinder/" target = "_blank" >
-                            <div class = "website_anime path_anime" ><div id = "path_animation_div" class = "path_anime_div">
-
-                        </div></div></a>
-                        <a href = "https://evilewawa.github.io/hexagon/" target = "_blank" >
-                            <div class = "website_anime hex_anime" id = "hex_animation_div">
-                                <svg id = "hex_svg"></svg>
-                            </div></a>
-                    </div>
-                 
-                  
-             </section>
-            <br/>
-            <footer class = "backwhite">Maaz Khan</footer>
-                <!-- </div> -->
-                <!-- <section class = "backwhite">
-                    <h1>Projects</h1>
-                    <p>A library of all my current and past projects, ordered in the order most recently </p>
-                    <div class = "general_block">
-                        <h1 class = "project_title">walid</h1>
-                        <p class = "project_content ">walid</p>
-                    </div>
-                </section>
-                <section class = "backwhite">
-                    <h1>Nice Cruves</h1>
-                    <p>Beatae cum modi accusamus temporibus voluptatibus quis ea culpa ab asperiores cumque ex earum soluta maxime nobis non facilis placeat minus, dicta magnam natus ipsa id omnis delectus veniam. Est?</p>
-                </section>
-                <section class = "backwhite">
-                    <h1>Nice Cruves</h1>
-                    <p>Minus incidunt porro corporis iure architecto culpa eius inventore accusantium. Asperiores, tenetur voluptas iusto quam iste nesciunt fugit repellendus aliquid optio ullam minus laudantium, quo, eligendi vel dolorem provident ducimus!</p>
-                </section>
-                <section class = "backblackgrey">
-                    <h1>Nice Cruves</h1>
-                    <p>Distinctio animi nesciunt recusandae ut adipisci. Laborum esse expedita, voluptatum itaque iure molestias deserunt delectus atque ullam nostrum est similique ipsum quasi quia! Ratione nihil, reprehenderit porro natus modi tenetur!</p>
-                </section>
-                <section class = backyellow>
-                    <h1>Nice Cruves</h1>
-                    <p>Esse repudiandae recusandae, doloribus fuga culpa ducimus sapiente ipsam ad officiis, ea eum deserunt iusto distinctio laborum aperiam eius veniam quasi. Molestias necessitatibus dolorum iste eligendi repellat officiis nemo quis!</p>
-                </section>
-                <section class = backpurple>
-                    <h1>Nice Cruves</h1>
-                    <p>Fugiat quos amet eaque reiciendis quasi, maxime magni ducimus consequatur numquam incidunt facere ea nihil veniam fuga error expedita a tempora labore enim nesciunt. Eaque accusamus saepe consectetur modi explicabo.</p>
-                </section>
-                <section>
-                    <h1>Nice Cruves</h1>
-                    <p>Facilis modi temporibus ipsam blanditiis doloremque labore iste cumque placeat voluptas. Eligendi excepturi non iste illo, veritatis corporis debitis vel ipsum vitae odit doloremque quibusdam rem ex? Distinctio, in quasi!</p>
-                </section>
-                <section>
-                    <h1>Nice Cruves</h1>
-                    <p>Consequatur ex facilis eius quos velit ut, nisi consequuntur suscipit omnis adipisci ullam ipsum necessitatibus at vitae quo voluptas facere explicabo? Voluptatibus maiores et corporis officia temporibus, esse eum neque?</p>
-                </section> -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <p class="timeline-org">Canadian Mental Health Organization</p>
+                    <p class="timeline-role">Information Technology Assistant</p>
+                    <p class="timeline-date">2022</p>
+                    <ul>
+                        <li>Built a Python + Selenium + Pandas web scraping pipeline to gather data on 500+ users, saving $5,000/month for the department.</li>
+                        <li>Co-developed an Azure Cloud automation script for on-boarding, saving 2+ hours per new hire.</li>
+                        <li>Maintained Azure Active Directory services for 300+ employees.</li>
+                    </ul>
+                </div>
             </div>
-        </div></div>
-    </body>
 
-    <script src = "index.js"></script>
-    
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <p class="timeline-org">My Code Club</p>
+                    <p class="timeline-role">Programming Instructor</p>
+                    <p class="timeline-date">2021 – 2022</p>
+                    <ul>
+                        <li>Taught Python and Scratch to students, designing curriculum and running a virtual classroom.</li>
+                        <li>Created Python tutorials distributed organization-wide.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ── Projects ─────────────────────────────────────── -->
+    <section class="section fade-in" id="projects">
+        <p class="section-label">Projects</p>
+        <h2 class="section-title">Things I've Built</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-header">
+                    <p class="project-name">Workout Logger</p>
+                    <div class="project-links">
+                        <a href="https://github.com/evilewawa/workout-app-frontend" target="_blank" aria-label="GitHub">
+                            <img src="github icon.svg" alt="GitHub">
+                        </a>
+                        <a href="https://workout-tracker-ries.onrender.com/" target="_blank" aria-label="Live demo">
+                            <img src="link.webp" alt="Live">
+                        </a>
+                    </div>
+                </div>
+                <div class="project-desc">
+                    <ul>
+                        <li>Full-stack app to streamline workout logging — no manual time tracking needed.</li>
+                        <li>Implemented MongoDB storage and workout display; React Native frontend in progress.</li>
+                    </ul>
+                </div>
+                <div class="tech-tags">
+                    <span class="tech-tag">MongoDB</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Express</span>
+                    <span class="tech-tag">React Native</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-header">
+                    <p class="project-name">Visualizer Websites</p>
+                </div>
+                <div class="project-desc">
+                    A collection of algorithm visualizers built from scratch to deepen understanding of core CS concepts. Click the demos below to explore each one.
+                </div>
+                <div class="tech-tags">
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Canvas / SVG</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Visualizer demos -->
+        <div class="visualizer-demos" style="margin-top:1.75rem;">
+            <a href="https://evilewawa.github.io/sorting/" target="_blank">
+                <div class="website_anime sort_anime" id="sorting_animation_div"></div>
+            </a>
+            <a href="https://evilewawa.github.io/pathfinder/" target="_blank">
+                <div class="website_anime path_anime">
+                    <div id="path_animation_div" class="path_anime_div"></div>
+                </div>
+            </a>
+            <a href="https://evilewawa.github.io/hexagon/" target="_blank">
+                <div class="website_anime hex_anime" id="hex_animation_div">
+                    <svg id="hex_svg"></svg>
+                </div>
+            </a>
+        </div>
+
+    </section>
+
+    <!-- ── Footer ───────────────────────────────────────── -->
+    <footer>
+        <span>Maaz Khan</span> · Built with HTML, CSS &amp; JS
+    </footer>
+
+    <script src="index.js"></script>
+</body>
 </html>

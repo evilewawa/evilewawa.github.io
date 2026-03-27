@@ -1,3 +1,15 @@
+// Scroll fade-in observer
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+        if (e.isIntersecting) {
+            e.target.classList.add('visible')
+            observer.unobserve(e.target)
+        }
+    })
+}, { threshold: 0.12 })
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el))
+
 const body_div = document.getElementById("body")
 const sorting_animation_div = document.getElementById("sorting_animation_div")
 const path_animation_div = document.getElementById("path_animation_div")
