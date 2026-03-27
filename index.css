@@ -617,12 +617,12 @@ nav {
 .path_row { display: flex; }
 
 .path_node {
-    width: 22px;
-    height: 22px;
+    width: 14px;
+    height: 14px;
     background: rgba(88,166,255,0.15);
     border: 1px solid rgba(88,166,255,0.2);
     margin: 2px;
-    border-radius: 4px;
+    border-radius: 3px;
 }
 
 .hex_anime { align-items: center; justify-content: center; }
@@ -633,7 +633,7 @@ nav {
     stroke-width: 2px;
 }
 
-svg { height: 130px; margin: 0; }
+svg { height: 110px; width: 160px; margin: 0; overflow: visible; }
 
 /* ── Footer ───────────────────────────────────────────────── */
 footer {
