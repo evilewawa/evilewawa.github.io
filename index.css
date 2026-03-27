@@ -554,12 +554,12 @@ nav {
     border: 1px solid var(--border);
     overflow: hidden;
     background: var(--surface);
-    width: 220px;
-    height: 160px;
+    width: 230px;
+    height: 190px;
     display: flex;
     align-items: flex-end;
     justify-content: center;
-    padding: 12px;
+    padding: 16px;
     cursor: pointer;
     transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
     position: relative;
@@ -597,7 +597,7 @@ nav {
     display: flex;
     flex-direction: row;
     align-items: flex-end;
-    gap: 6px;
+    gap: 4px;
 }
 
 .sort_div {
@@ -617,12 +617,12 @@ nav {
 .path_row { display: flex; }
 
 .path_node {
-    width: 14px;
-    height: 14px;
+    width: 10px;
+    height: 10px;
     background: rgba(88,166,255,0.15);
     border: 1px solid rgba(88,166,255,0.2);
-    margin: 2px;
-    border-radius: 3px;
+    margin: 1.5px;
+    border-radius: 2px;
 }
 
 .hex_anime { align-items: center; justify-content: center; }
@@ -633,7 +633,7 @@ nav {
     stroke-width: 2px;
 }
 
-svg { height: 110px; width: 160px; margin: 0; overflow: visible; }
+svg { height: 100px; width: 160px; margin: 0; overflow: visible; }
 
 /* ── Footer ───────────────────────────────────────────────── */
 footer {

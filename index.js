@@ -17,9 +17,9 @@ const hex_animation_div = document.getElementById("hex_animation_div")
 const hex_animation_svg = document.getElementById("hex_svg")
 
 
-const sort_count = 5
-const path_row_count = 5
-const path_col_count = 5
+const sort_count = 9
+const path_row_count = 7
+const path_col_count = 7
 function createAnimations(){
     // boiler plate creating divs for the animations as soon as the page loads
 
@@ -28,8 +28,8 @@ function createAnimations(){
         let sort_div = document.createElement("div")
         sort_div.setAttribute("id", "sort" + i)
         sort_div.classList.add("sort_div")
-        sort_div.style.width = "18px"
-        sort_div.style.height = 18*(i+1) + "px"
+        sort_div.style.width = "8px"
+        sort_div.style.height = 10*(i+1) + "px"
         sorting_animation_div.appendChild(sort_div)
     }
 
@@ -43,8 +43,6 @@ function createAnimations(){
             let col_div = document.createElement("div")
             col_div.setAttribute("id", "path" +i+  "" +j)
             col_div.classList.add("path_node")
-            col_div.style.width = "14px"
-            col_div.style.height = "14px"
             row_div.appendChild(col_div)
         }
         path_animation_div.appendChild(row_div)
@@ -57,10 +55,10 @@ function createAnimations(){
             let poly = document.createElementNS("http://www.w3.org/2000/svg", "polygon")
             let hex_coords = getHexCoords(i, j)
             for (let k = 0; k < hex_coords.length; k++){
-                hex_coords[k][0] += 25
+                hex_coords[k][0] += 15
                 // bad solution below
                 if (counts[i] == 5){
-                    let side_length = 13
+                    let side_length = 8
                     let width = Math.cos(Math.PI/6)*side_length
                     hex_coords[k][0] -= width*2
                 }
@@ -94,7 +92,7 @@ function turnCoordsToString(coords){
 function getHexCoords(i ,j){
     // function for baseline hexagon coordinates
     // returns overall hex coordinates (each indivdual is changed based on changedHexCoords fucntion)
-    let side_length = 13
+    let side_length = 8
     let height = Math.sqrt((side_length**2 + (side_length/2)**2))
     let width = Math.cos(Math.PI/6)*side_length
 
@@ -128,7 +126,7 @@ function getHexCoords(i ,j){
     return hex_coords
 }
 function changeHexCoords(i,j,hex_coords){
-    let side_length = 13
+    let side_length = 8
     let height = Math.sqrt((side_length**2 + (side_length/2)**2))
     let width = Math.cos(Math.PI/6)*side_length
     let shiftx = width*2*j
